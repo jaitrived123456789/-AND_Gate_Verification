@@ -1,0 +1,43 @@
+# Makefile for AND Gate Verification using ModelSim
+
+# Directories
+RTL_DIR = rtl
+ENV_DIR = env
+TB_DIR  = tb
+WORKLIB = work
+
+# Files
+RTL_SRCS = $(RTL_DIR)/my_and.sv $(RTL_DIR)/and_if.sv
+ENV_SRCS = $(ENV_DIR)/and_pkg.sv
+TB_SRC   = $(TB_DIR)/tb_my_and.sv
+
+# Simulator flags
+VLOG_FLAGS = +acc +define+SV
+VSIM_FLAGS = -c -do "run -all; quit"
+
+# Top-level testbench module
+TOP = tb_my_and
+
+# Default target
+all: compile simulate
+
+# Create library
+lib:
+	vlib $(WORKLIB)
+
+# Compile sources
+compile: lib
+	vlog $(VLOG_FLAGS) -work $(WORKLIB) \
+		$(RTL_SRCS) \
+		$(ENV_SRCS) \
+		$(TB_SRC)
+
+# Simulate
+simulate:
+	vsim $(VSIM_FLAGS) $(WORKLIB).$(TOP)
+
+# Clean generated files
+clean:
+	@rm -rf transcript vsim.wlf $(WORKLIB) *.log
+
+.PHONY: all compile simulate clean lib

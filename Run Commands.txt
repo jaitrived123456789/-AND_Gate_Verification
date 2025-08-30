@@ -1,0 +1,2 @@
+vlog +sv and_if.sv my_and.sv and_pkg.sv tb_my_and.sv
+vsim -c tb_my_and -do "run -all; exit"

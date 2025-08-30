@@ -1,0 +1,18 @@
+Objective
+The objective of this project is to design and verify a simple 2-input AND gate using SystemVerilog advanced verification methodologies. The verification environment is built with modular and reusable components including interface, transaction classes, driver, monitor, scoreboard, and environment classes. This setup enables automated randomized stimulus generation, functional coverage, and result checking to ensure the correctness of the AND gate implementation.
+
+Key goals include:
+
+Create a synthesizable AND gate module.
+
+Develop a transaction-level verification environment using classes and interfaces.
+
+Implement driver and monitor to drive inputs and sample outputs from the DUT.
+
+Use a scoreboard to compare expected results with actual DUT outputs.
+
+Run constrained random tests to cover all input combinations of the AND gate.
+
+Demonstrate simulation using ModelSim with automated testbench execution and waveform analysis.
+
+Provide meaningful PASS/FAIL messages for functional correctness.

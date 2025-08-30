@@ -1,0 +1,33 @@
+What We Have Done to Achieve the Objective
+1>Designed the AND Gate (DUT):
+Created a simple 2-input AND gate module (my_and) with inputs a, b and output y.
+
+2>Defined an Interface (and_if):
+Developed a SystemVerilog interface to connect the DUT signals and enable modular testbench communication.
+
+3>Created Transaction Class (and_txn):
+Built a transaction class to represent stimulus data (a and b) and expected output (expected_y), including methods to compute expected results and display transactions.
+
+4>Implemented Driver Class (and_driver):
+Wrote a driver class that receives transactions and drives the DUT inputs through the interface.
+
+5>Implemented Generator Class (and_gen):
+Created a stimulus generator that randomizes input transactions and sends them to the driver via a mailbox.
+
+6>Implemented Monitor Class (and_monitor):
+Sampled DUT outputs and inputs from the interface, created corresponding transactions, and sent them to the scoreboard.
+
+7>Implemented Scoreboard Class (and_scoreboard):
+Compared expected results from transactions with actual DUT outputs to check correctness and print PASS/FAIL messages.
+
+8>Created Environment Class (and_env):
+Instantiated generator, driver, monitor, and scoreboard, coordinated the communication between components, and controlled the test execution flow.
+
+9>Developed Testbench Module (tb_my_and):
+Instantiated interface and DUT, created the environment, and started the test sequence.
+
+10>Automated Simulation Flow:
+Used ModelSim commands to compile, simulate, and generate waveform outputs, including running tests in batch mode and viewing waveforms in GUI.
+
+11>Test Coverage and Results:
+Ran randomized tests covering all input combinations, with clear verification messages confirming that the DUT output matches the expected AND logic.

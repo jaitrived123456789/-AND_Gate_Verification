@@ -1,0 +1,13 @@
+vlib work
+vlog ../rtl/my_and.sv ../rtl/and_if.sv ../env/and_pkg.sv ../tb/tb_my_and.sv
+vsim -c -do "run -all; quit" work.tb_my_and
+or
+vsim -c tb_my_and -do "run -all; exit"
+
+vsim work.tb_my_and
+
+vsim -gui work.tb_my_and
+in GUI
+add wave -recursive sim:/tb_my_and
+run -all
+

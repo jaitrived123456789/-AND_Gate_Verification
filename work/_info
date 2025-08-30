@@ -1,0 +1,153 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dF:/vlsi_study/Test_ground/And_Gate_Verification/learn professional method
+T_opt
+!s110 1754774980
+VCn4DRRhi5WQYX=7Q^nd=Q1
+04 9 4 work tb_my_and fast 0
+=1-e4aaeae2f937-6897bdc4-151-3424
+o-quiet -auto_acc_if_foreign -work work
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.7;67
+Yand_if
+Z2 DXx6 sv_std 3 std 0 22 >9az<^>2ff9DAl3OFGaAf1
+Z3 !s110 1754774963
+!i10b 1
+!s100 mm^H9_1HbE3f6nZQ[Hh_:2
+IOiUjzgMYQzc[WeN8NX=Dl1
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 !s105 tb_my_and_sv_unit
+S1
+R0
+w1752070438
+8tb\..\rtl\and_if.sv
+Z6 Ftb\..\rtl\and_if.sv
+L0 1
+Z7 OL;L;10.7;67
+r1
+!s85 0
+31
+Z8 !s108 1754774963.000000
+Z9 !s107 tb\..\rtl\my_and.sv|tb\..\rtl\and_if.sv|env\and_env.sv|env\and_scoreboard.sv|env\and_monitor.sv|env\and_driver.sv|env\and_gen.sv|env\and_txn.sv|tb/tb_my_and.sv|env/and_pkg.sv|rtl/and_if.sv|rtl/my_and.sv|
+Z10 !s90 +acc|+define+SV|-work|work|rtl/my_and.sv|rtl/and_if.sv|env/and_pkg.sv|tb/tb_my_and.sv|
+!i113 0
+Z11 o+acc -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 !s92 +acc +define+SV -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+Xand_pkg
+!s115 and_if
+R2
+R3
+!i10b 1
+!s100 z5>IIlA[XbVY6fL7DbM<H0
+IGE]ZQW=^?Fd8=6eToOnLT0
+VGE]ZQW=^?Fd8=6eToOnLT0
+S1
+R0
+w1752148913
+8env/and_pkg.sv
+Fenv/and_pkg.sv
+Fenv\and_txn.sv
+Fenv\and_gen.sv
+Fenv\and_driver.sv
+Fenv\and_monitor.sv
+Fenv\and_scoreboard.sv
+Fenv\and_env.sv
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+vmy_and
+R2
+R3
+!i10b 1
+!s100 cQXJ2I7KbF6FSZ54U2g;A3
+IHZ^7PG7FTb8793TVT36533
+R4
+R5
+S1
+R0
+w1752070421
+8tb\..\rtl\my_and.sv
+Z13 Ftb\..\rtl\my_and.sv
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+vtb_my_and
+R2
+Z14 DXx4 work 7 and_pkg 0 22 GE]ZQW=^?Fd8=6eToOnLT0
+DXx4 work 17 tb_my_and_sv_unit 0 22 4HI8:QD@TloJY_X5CMCnZ3
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 C7Y56`e7ji`nX8T:jI0oQ1
+IDIZRS`;Ai@UIhK02K5mna3
+R5
+S1
+R0
+Z15 w1752148386
+Z16 8tb/tb_my_and.sv
+Z17 Ftb/tb_my_and.sv
+L0 6
+R7
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+Xtb_my_and_sv_unit
+R2
+R14
+V4HI8:QD@TloJY_X5CMCnZ3
+r1
+!s85 0
+31
+!i10b 1
+!s100 5;l:W]iU?VdZ1hlSUz=2e1
+I4HI8:QD@TloJY_X5CMCnZ3
+!i103 1
+S1
+R0
+R15
+R16
+R17
+R6
+R13
+L0 4
+R7
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
